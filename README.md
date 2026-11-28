@@ -199,7 +199,7 @@ rcm-analytics-dashboard/
 
 ## Roadmap
 
-- **v8:** more realistic payer mix (state Medicaid fee-for-service, VA, hospice, workers' compensation, motor vehicle accident, out-of-state plans) and additional denial scenarios.
+- **v1.1:** more realistic payer mix (state Medicaid fee-for-service, VA, hospice, workers' compensation, motor vehicle accident, out-of-state plans) and additional denial scenarios.
 
 ---
 
