@@ -1,0 +1,5 @@
+~$*.xlsx
+.pbi/
+*.tmp
+__pycache__/
+out/
